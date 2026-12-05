@@ -29,6 +29,16 @@ cp -a .next/standalone "$PKG/app"
 rm -f "$PKG/app/.env" "$PKG/app/.env.production" "$PKG/app/.env.local"
 cp -a .next/static "$PKG/app/.next/static"
 cp -a public "$PKG/app/public"
+# Blog ro'yxati CI'da haqiqiy kalitsiz bo'sh holda oldindan render qilinadi.
+# Shu nusxa paketga tushsa, deploydan keyin /uz|ru|en/blog bir necha daqiqa
+# bo'sh turadi: Passenger jarayonni javobdan so'ng darhol to'xtatadi, fondagi
+# ISR qayta yaratish tugamay qoladi, Engintron esa bo'sh javobni 5 daqiqagacha
+# keshlaydi (2026-12-06). Fayl bo'lmasa Next.js (fallback: blocking) birinchi
+# so'rovda sahifani bazadan to'liq render qilib keshga yozadi — maqola
+# sahifalari ham shunday ishlaydi.
+for l in uz ru en; do
+  rm -f "$PKG/app/.next/server/app/$l/blog.html" "$PKG/app/.next/server/app/$l/blog.rsc" "$PKG/app/.next/server/app/$l/blog.meta"
+done
 cp deploy/cpanel/app.js deploy/cpanel/package.json "$PKG/"
 mkdir -p "$PKG/deploy"
 cp deploy/update-geoip.sh "$PKG/deploy/"
