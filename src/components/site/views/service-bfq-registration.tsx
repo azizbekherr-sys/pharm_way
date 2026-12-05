@@ -170,7 +170,7 @@ export default function ServiceBfqRegistrationView({ t, L, locale, slots = {} }:
                 </span>
               </button>
               <div className="faq-answer">
-                <div>{t("Ro‘yxatdan o‘tgandan so‘ng qo‘shimcha import sertifikati talab qilinishi mumkin, buni alohida ko‘rib chiqamiz.")}</div>
+                <div>{t("BFQni olib kirishning asosiy hujjati — 5 yil amal qiladigan ruxsatnoma. Bundan tashqari har bir partiya uchun laboratoriya sinovi asosida sanitariya-epidemiologik xulosa olinadi va yorliq o‘zbek tilida bo‘lishi shart.")}</div>
               </div>
             </div>
             <div className="faq-item faq-card">

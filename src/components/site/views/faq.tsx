@@ -69,7 +69,7 @@ export default function FaqView({ t, L, locale, slots = {} }: Props) {
                   </span>
                 </button>
                 <div className="faq-answer">
-                  <div>{t("O‘zbekistonda BFQ registratsiya guvohnomasi odatda 5 yilga beriladi. Muddati tugashidan 6 oy oldin qayta registratsiya jarayonini boshlash tavsiya etiladi.")}</div>
+                  <div>{t("O‘zbekistonda BFQ ruxsatnomasi 5 yilga beriladi, dori vositasining ro‘yxatdan o‘tganlik guvohnomasi ham 5 yil amal qiladi. Muddati tugashidan kamida 6 oy oldin yangilash jarayonini boshlash tavsiya etiladi.")}</div>
                 </div>
               </div>
               <div className="faq-item faq-card" data-cat="registratsiya">
@@ -83,7 +83,7 @@ export default function FaqView({ t, L, locale, slots = {} }: Props) {
                   </span>
                 </button>
                 <div className="faq-answer">
-                  <div>{t("Ha, importga mo‘ljallangan mahsulotlar uchun GMP sertifikati talab etiladi. Biz BFQ registratsiyasi jarayonida barcha talablarga mos kelishingizga yordam beramiz.")}</div>
+                  <div>{t("Dori vositalari uchun — ha: 2026-yil 1-yanvardan ro‘yxatdan o‘tkazish va guvohnomani uzaytirish uchun milliy GMP sertifikati talab qilinadi (tan olish tartibidagi va JSST prekvalifikatsiyasidan o‘tgan dorilar bundan mustasno). BFQ uchun GMP sertifikati majburiy emas, ammo 2028-yil 1-yanvardan BFQ ruxsatnomasi uchun HACCP tizimi talab qilinadi.")}</div>
                 </div>
               </div>
               <div className="faq-item faq-card" data-cat="registratsiya">
@@ -139,7 +139,7 @@ export default function FaqView({ t, L, locale, slots = {} }: Props) {
                   </span>
                 </button>
                 <div className="faq-answer">
-                  <div>{t("Asosiy hujjatlar: ishlab chiqaruvchi litsenziyasi, GMP sertifikati, mahsulot spesifikatsiyasi, klinik tadqiqot ma’lumotlari (agar talab qilinsa), qadoqlash va yorliq namunalari, kelib chiqish sertifikati.")}</div>
+                  <div>{t("BFQ uchun: ishlab chiqaruvchining ishonchnomasi, xavfsizlik yoki ishlab chiqarilgan mamlakatda ro‘yxatdan o‘tganlik hujjati, tarkib, o‘zbek tilidagi qadoq maketi va laboratoriya xulosalari. Dori vositalari uchun: CTD formatidagi elektron dossiye, GMP hujjatlari, ishlab chiqarilgan mamlakatdagi ro‘yxatdan o‘tganlik hujjati va namunalar.")}</div>
                 </div>
               </div>
               <div className="faq-item faq-card" data-cat="hujjatlar">
@@ -265,7 +265,7 @@ export default function FaqView({ t, L, locale, slots = {} }: Props) {
                   </span>
                 </button>
                 <div className="faq-answer">
-                  <div>{t("Farmatsevtik mahsulotlarni import qilish uchun registratsiya guvohnomasi, import litsenziyasi va bojxona hujjatlari talab etiladi. Biz barcha ruxsatnomalarni olishda yordam beramiz.")}</div>
+                  <div>{t("Dori vositalari uchun: O‘zbekistonda ro‘yxatdan o‘tganlik guvohnomasi, import qiluvchida farmatsevtika faoliyati (ulgurji savdo) litsenziyasi, raqamli markirovka kodlari va bojxona hujjatlari. BFQ uchun: amaldagi ruxsatnoma, o‘zbek tilidagi yorliq va har bir partiya uchun sanitariya-epidemiologik xulosa. Biz barcha bosqichlarda yordam beramiz.")}</div>
                 </div>
               </div>
               <div className="faq-item faq-card" data-cat="import">

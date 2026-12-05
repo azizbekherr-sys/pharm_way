@@ -922,12 +922,12 @@
       {
         "category": "registration",
         "q": "How many years is the registration certificate valid for?",
-        "a": "In Uzbekistan, the BFQ registration certificate is usually valid for 5 years. We recommend starting re-registration 6 months before expiration."
+        "a": "In Uzbekistan a dietary supplement permit is issued for 5 years, and a medicine's registration certificate is also valid for 5 years. We recommend starting the renewal at least 6 months before expiry."
       },
       {
         "category": "registration",
         "q": "Is a GMP certificate mandatory?",
-        "a": "Yes, a GMP certificate is required for products intended for import. We help you meet all requirements during BFQ registration and certification."
+        "a": "For medicines, yes: since 1 January 2026 a national GMP certificate is required for registration and renewal (products registered by recognition and WHO-prequalified products are exempt). For dietary supplements GMP is not mandatory, but from 1 January 2028 a HACCP system will be required for a supplement permit."
       },
       {
         "category": "registration",
@@ -947,7 +947,7 @@
       {
         "category": "documents",
         "q": "What are the main documents required for registration?",
-        "a": "Key documents include: manufacturer's license, GMP certificate, product specification, clinical trial data (if required), packaging and label samples, and certificate of origin."
+        "a": "For dietary supplements: the manufacturer's power of attorney, a safety or home-country registration document, the composition, pack artwork in Uzbek and laboratory conclusions. For medicines: an electronic dossier in CTD format, GMP documents, the home-country registration document and samples."
       },
       {
         "category": "documents",
@@ -992,7 +992,7 @@
       {
         "category": "logistics",
         "q": "What permits are needed for import?",
-        "a": "Importing pharmaceutical products requires a registration certificate, import license, and customs documents. We help obtain all necessary permits."
+        "a": "For medicines: a registration certificate in Uzbekistan, the importer's pharmaceutical activity (wholesale) licence, digital marking codes and customs documents. For dietary supplements: a valid permit, labeling in Uzbek and a sanitary-epidemiological conclusion for each batch. We help at every stage."
       },
       {
         "category": "logistics",
