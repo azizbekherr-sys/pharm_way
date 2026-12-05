@@ -132,7 +132,7 @@ export default function ContactView({ t, L, locale, slots = {} }: Props) {
                 </span>
               </button>
               <div className="faq-answer">
-                <div>{t("Mahsulot turiga qarab 3 oydan 12 oygacha.")}</div>
+                <div>{t("BFQ registratsiyasi odatda 3–6 oy davom etadi, dori vositalarini ro‘yxatdan o‘tkazish esa ko‘proq vaqt oladi. Aniqroq muddat hujjatlar tekshirilgandan keyin belgilanadi.")}</div>
               </div>
             </div>
             <div className="faq-item faq-card">

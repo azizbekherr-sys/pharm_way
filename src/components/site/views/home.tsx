@@ -485,7 +485,7 @@ export default function HomeView({ t, L, locale, slots = {} }: Props) {
             <div className="eyebrow">{t("Muddat va status")}</div>
             <h2>{t("Har bir bosqich bo‘yicha aniq status oling")}</h2>
             <p className="lead">{t("Dastlabki hujjatlar tahlili odatda bir ish kuni davom etadi. Zarur ma’lumotlar olingandan keyin tijorat taklifi odatda bir–ikki ish kuni ichida tayyorlanadi.")}</p>
-            <p className="lead">{t("Registratsiya jarayoni mahsulot turi, hujjatlar holati, laboratoriya talablari va davlat ekspertizasiga qarab o‘rtacha ikki–to‘rt oy davom etishi mumkin.")}</p>
+            <p className="lead">{t("BFQ registratsiyasi mahsulot tarkibi, hujjatlar holati, laboratoriya talablari va davlat ekspertizasiga qarab odatda 3–6 oy davom etadi.")}</p>
           </div>
           <div className="card dashboard">
             <div className="dash-head">
@@ -576,7 +576,7 @@ export default function HomeView({ t, L, locale, slots = {} }: Props) {
                 </span>
               </button>
               <div className="faq-answer">
-                <div>{t("Mahsulot turiga qarab jarayon o‘rtacha ikki–to‘rt oy davom etishi mumkin. Aniqroq muddat hujjatlar tekshirilgandan keyin belgilanadi.")}</div>
+                <div>{t("BFQ registratsiyasi odatda 3–6 oy davom etadi, dori vositalarini ro‘yxatdan o‘tkazish esa ko‘proq vaqt oladi. Aniqroq muddat hujjatlar tekshirilgandan keyin belgilanadi.")}</div>
               </div>
             </div>
             <div className="faq-item faq-card">
