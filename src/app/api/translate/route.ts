@@ -8,6 +8,7 @@ const LANG_NAMES: Record<string, string> = {
   uz: "O'zbek",
   ru: "Rus",
   en: "Ingliz",
+  zh: "Xitoy (soddalashtirilgan, zh-CN)",
 };
 
 export async function POST(req: NextRequest) {

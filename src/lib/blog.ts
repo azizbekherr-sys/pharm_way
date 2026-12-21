@@ -7,13 +7,16 @@ type BlogPostRow = {
   title: string;
   title_ru: string | null;
   title_en: string | null;
+  title_zh?: string | null;
   slug: string;
   excerpt: string | null;
   excerpt_ru: string | null;
   excerpt_en: string | null;
+  excerpt_zh?: string | null;
   content: string;
   content_ru: string | null;
   content_en: string | null;
+  content_zh?: string | null;
   category: string;
   read_time: number | null;
   tags: string[] | null;
@@ -26,22 +29,21 @@ type BlogPostRow = {
   views: number | null;
 };
 
-const READ_TIME_UNIT: Record<string, string> = { uz: "daqiqa", ru: "минут", en: "min" };
-const DATE_LOCALE: Record<string, string> = { uz: "uz-UZ", ru: "ru-RU", en: "en-US" };
+const READ_TIME_UNIT: Record<string, string> = { uz: "daqiqa", ru: "минут", en: "min", zh: "分钟" };
+const DATE_LOCALE: Record<string, string> = { uz: "uz-UZ", ru: "ru-RU", en: "en-US", zh: "zh-CN" };
 
-function localize(row: BlogPostRow, base: string, ru: string | null, en: string | null, locale: string) {
-  if (locale === "ru") return ru || base;
-  if (locale === "en") return en || base;
-  return base;
+/** Tarjima bo'lsa — shu tildagi matn, bo'lmasa o'zbekcha asl matn. */
+function localize(base: string, tr: Record<string, string | null | undefined>, locale: string) {
+  return (locale !== "uz" && tr[locale]) || base;
 }
 
 function mapRow(row: BlogPostRow, locale: string): BlogPostData {
   return {
     slug: row.slug,
     category: row.category,
-    title: localize(row, row.title, row.title_ru, row.title_en, locale),
-    excerpt: localize(row, row.excerpt ?? "", row.excerpt_ru, row.excerpt_en, locale),
-    content: localize(row, row.content, row.content_ru, row.content_en, locale),
+    title: localize(row.title, { ru: row.title_ru, en: row.title_en, zh: row.title_zh }, locale),
+    excerpt: localize(row.excerpt ?? "", { ru: row.excerpt_ru, en: row.excerpt_en, zh: row.excerpt_zh }, locale),
+    content: localize(row.content, { ru: row.content_ru, en: row.content_en, zh: row.content_zh }, locale),
     date: new Date(row.published_at ?? row.created_at).toLocaleDateString(DATE_LOCALE[locale] ?? "uz-UZ", {
       day: "numeric",
       month: "long",
@@ -57,11 +59,16 @@ function mapRow(row: BlogPostRow, locale: string): BlogPostData {
   };
 }
 
-/** Maqola qaysi tillarda to'liq mavjud: uz har doim, ru/en — matni tarjima qilingan bo'lsa. */
-export function availableLocales(row: { content_ru?: string | null; content_en?: string | null }): string[] {
+/** Maqola qaysi tillarda to'liq mavjud: uz har doim, ru/en/zh — matni tarjima qilingan bo'lsa. */
+export function availableLocales(row: {
+  content_ru?: string | null;
+  content_en?: string | null;
+  content_zh?: string | null;
+}): string[] {
   const out = ["uz"];
   if (row.content_ru && row.content_ru.trim()) out.push("ru");
   if (row.content_en && row.content_en.trim()) out.push("en");
+  if (row.content_zh && row.content_zh.trim()) out.push("zh");
   return out;
 }
 

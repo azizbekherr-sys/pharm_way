@@ -7,22 +7,25 @@ import { Star, Upload, X, ImageIcon, Sparkles, Eye, Wand2, Link2 } from "lucide-
 import { blogCategories } from "@/config/site";
 import RichTextEditor from "@/components/admin/RichTextEditor";
 
-type Lang = "uz" | "ru" | "en";
+type Lang = "uz" | "ru" | "en" | "zh";
 
 type BlogFormValues = {
   id?: string;
   title: string;
   titleRu: string;
   titleEn: string;
+  titleZh: string;
   slug: string;
   category: string;
   readTime: number;
   excerpt: string;
   excerptRu: string;
   excerptEn: string;
+  excerptZh: string;
   content: string;
   contentRu: string;
   contentEn: string;
+  contentZh: string;
   published: boolean;
   featured: boolean;
   coverImage: string;
@@ -33,24 +36,27 @@ const EMPTY: BlogFormValues = {
   title: "",
   titleRu: "",
   titleEn: "",
+  titleZh: "",
   slug: "",
   category: blogCategories[1],
   readTime: 5,
   excerpt: "",
   excerptRu: "",
   excerptEn: "",
+  excerptZh: "",
   content: "",
   contentRu: "",
   contentEn: "",
+  contentZh: "",
   published: false,
   featured: false,
   coverImage: "",
   tags: "",
 };
 
-const TITLE_KEY: Record<Lang, keyof BlogFormValues> = { uz: "title", ru: "titleRu", en: "titleEn" };
-const EXCERPT_KEY: Record<Lang, keyof BlogFormValues> = { uz: "excerpt", ru: "excerptRu", en: "excerptEn" };
-const CONTENT_KEY: Record<Lang, keyof BlogFormValues> = { uz: "content", ru: "contentRu", en: "contentEn" };
+const TITLE_KEY: Record<Lang, keyof BlogFormValues> = { uz: "title", ru: "titleRu", en: "titleEn", zh: "titleZh" };
+const EXCERPT_KEY: Record<Lang, keyof BlogFormValues> = { uz: "excerpt", ru: "excerptRu", en: "excerptEn", zh: "excerptZh" };
+const CONTENT_KEY: Record<Lang, keyof BlogFormValues> = { uz: "content", ru: "contentRu", en: "contentEn", zh: "contentZh" };
 
 function slugify(text: string) {
   return text
@@ -122,7 +128,7 @@ export default function BlogForm({ initial }: { initial?: Partial<BlogFormValues
 
   async function handleAutoTranslate() {
     const sourceLang = tab;
-    const targetLangs = (["uz", "ru", "en"] as Lang[]).filter((l) => l !== sourceLang);
+    const targetLangs = (["uz", "ru", "en", "zh"] as Lang[]).filter((l) => l !== sourceLang);
 
     setTranslating(true);
     try {
@@ -217,15 +223,18 @@ export default function BlogForm({ initial }: { initial?: Partial<BlogFormValues
       title: values.title,
       title_ru: values.titleRu || null,
       title_en: values.titleEn || null,
+      title_zh: values.titleZh || null,
       slug: values.slug || slugify(values.title) || `post-${Date.now()}`,
       category: values.category,
       read_time: values.readTime,
       excerpt: values.excerpt || null,
       excerpt_ru: values.excerptRu || null,
       excerpt_en: values.excerptEn || null,
+      excerpt_zh: values.excerptZh || null,
       content: values.content,
       content_ru: values.contentRu || null,
       content_en: values.contentEn || null,
+      content_zh: values.contentZh || null,
       published: values.published,
       featured: values.featured,
       cover_image: values.coverImage || null,
@@ -274,7 +283,7 @@ export default function BlogForm({ initial }: { initial?: Partial<BlogFormValues
 
         <div className="flex items-center justify-between gap-3">
           <div className="flex gap-1 rounded-lg bg-slate-100 p-1">
-            {(["uz", "ru", "en"] as const).map((l) => (
+            {(["uz", "ru", "en", "zh"] as const).map((l) => (
               <button
                 key={l}
                 type="button"

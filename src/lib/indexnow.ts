@@ -32,7 +32,7 @@ export async function submitIndexNow(urls: string[]): Promise<boolean> {
   }
 }
 
-type PostLike = { slug?: string | null; published?: boolean | null; content_ru?: string | null; content_en?: string | null };
+type PostLike = { slug?: string | null; published?: boolean | null; content_ru?: string | null; content_en?: string | null; content_zh?: string | null };
 
 /**
  * Admin blogni o'zgartirgandan keyin: ochiq sahifalarni (ISR keshi) darhol
@@ -42,7 +42,7 @@ export async function afterBlogChange(post?: PostLike | null): Promise<void> {
   revalidateTag(PUBLIC_DATA_TAG);
   revalidatePath("/", "layout");
 
-  const urls = ["uz", "ru", "en"].map((l) => `${siteUrl}/${l}/blog`);
+  const urls = ["uz", "ru", "en", "zh"].map((l) => `${siteUrl}/${l}/blog`);
   if (post?.slug && post.published) {
     for (const l of availableLocales(post)) urls.push(`${siteUrl}/${l}/blog/${post.slug}`);
   }

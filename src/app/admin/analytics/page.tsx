@@ -137,6 +137,7 @@ const LOCALE_LABELS: Record<string, string> = {
   uz: "🇺🇿 O'zbekcha",
   ru: "🇷🇺 Ruscha",
   en: "🇬🇧 Inglizcha",
+  zh: "🇨🇳 Xitoycha",
 };
 
 const DEVICE_META: Record<string, { label: string; icon: typeof Smartphone; color: string; bar: string }> = {

@@ -766,3 +766,4 @@ a.blog-card{color:inherit;text-decoration:none}
 .hero-copy>.micro,.hero-copy>.article-meta{animation-delay:460ms}
 .hero-copy .split-word{transform:none;animation:pw-word .95s var(--ease-out) both;animation-delay:calc(var(--w,0) * 45ms)}
 @media (prefers-reduced-motion:reduce){.hero-copy.reveal>*,.hero-copy .split-word{animation:none}}
+:lang(zh) body,:lang(zh) h1,:lang(zh) h2,:lang(zh) h3{font-family:var(--font-inter),Inter,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Source Han Sans SC",ui-sans-serif,system-ui,sans-serif}

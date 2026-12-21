@@ -124,7 +124,7 @@ export default async function LocaleLayout({
   const t = getSiteT(locale);
 
   return (
-    <html lang={locale} className={`${inter.variable} ${interTight.variable}`}>
+    <html lang={locale === "zh" ? "zh-CN" : locale} className={`${inter.variable} ${interTight.variable}`}>
       <head>
         <link rel="dns-prefetch" href="https://akqjbbrclrlblrpxlutc.supabase.co" />
         {/* JS o'chiq bo'lsa ham kontent ko'rinsin (dizayn animatsiyalari JS bilan yoqiladi). */}
@@ -157,7 +157,7 @@ export default async function LocaleLayout({
           </a>
           <SiteSprite />
           <SiteHeader
-            locale={locale as "uz" | "ru" | "en"}
+            locale={locale as "uz" | "ru" | "en" | "zh"}
             labels={{
               home: t("Bosh sahifa"),
               services: t("Xizmatlar"),

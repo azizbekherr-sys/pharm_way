@@ -2,14 +2,14 @@ import dictionary from "./site-dict.json";
 
 /**
  * Sayt dizayni (pharm-way-site) tarjimasi: matnlar o'zbekcha manba, `site-dict.json`
- * har bir o'zbekcha iborani ru/en tarjimasiga moslaydi (dizayndagi i18n.js bilan bir xil).
+ * har bir o'zbekcha iborani ru/en/zh tarjimasiga moslaydi (dizayndagi i18n.js bilan bir xil).
  * Topilmasa — o'zbekcha matn qaytadi. Faqat server komponentlarida ishlatiladi,
  * shuning uchun lug'at brauzerga yuborilmaydi.
  */
-export type SiteLocale = "uz" | "ru" | "en";
+export type SiteLocale = "uz" | "ru" | "en" | "zh";
 export type SiteT = (uz: string) => string;
 
-type Dict = { dict: Record<"ru" | "en", Record<string, string>>; ui: Record<string, Record<string, unknown>> };
+type Dict = { dict: Record<"ru" | "en" | "zh", Record<string, string>>; ui: Record<string, Record<string, unknown>> };
 const DATA = dictionary as unknown as Dict;
 
 // Dizayn lug'atida yo'q, lekin sahifalarda uchraydigan qisqa iboralar.
@@ -47,13 +47,18 @@ const EXTRA: Record<"ru" | "en", Record<string, string>> = {
 };
 
 export function asSiteLocale(locale: string): SiteLocale {
-  return locale === "ru" || locale === "en" ? locale : "uz";
+  return locale === "ru" || locale === "en" || locale === "zh" ? locale : "uz";
 }
 
 export function getSiteT(locale: string): SiteT {
   const l = asSiteLocale(locale);
   if (l === "uz") return (s) => s;
   const dict = DATA.dict[l] ?? {};
+  // Xitoycha tarjimasi topilmagan ibora o'zbekcha emas, inglizcha ko'rsatiladi.
+  if (l === "zh") {
+    const en = DATA.dict.en ?? {};
+    return (s) => dict[s] ?? en[s] ?? EXTRA.en[s] ?? s;
+  }
   const extra = EXTRA[l];
   return (s) => dict[s] ?? extra[s] ?? s;
 }

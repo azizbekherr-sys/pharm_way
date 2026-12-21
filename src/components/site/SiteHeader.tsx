@@ -5,7 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 
-type Locale = "uz" | "ru" | "en";
+type Locale = "uz" | "ru" | "en" | "zh";
 
 export type HeaderLabels = {
   home: string;
@@ -23,6 +23,7 @@ const LANGS: { code: Locale; label: string }[] = [
   { code: "uz", label: "O‘zbekcha" },
   { code: "ru", label: "Русский" },
   { code: "en", label: "English" },
+  { code: "zh", label: "中文" },
 ];
 
 const NAV: { key: keyof HeaderLabels; path: string }[] = [
@@ -52,7 +53,7 @@ export default function SiteHeader({ locale, labels }: { locale: Locale; labels:
   const [scrolled, setScrolled] = useState(false);
   const langRef = useRef<HTMLDivElement>(null);
 
-  const rest = pathname.replace(/^\/(uz|ru|en)(?=\/|$)/, "");
+  const rest = pathname.replace(/^\/(uz|ru|en|zh)(?=\/|$)/, "");
   const L = (p: string) => `/${locale}${p}`;
   const active = (path: string) => (path === "" ? rest === "" : rest === path || rest.startsWith(`${path}/`));
 
@@ -132,7 +133,7 @@ export default function SiteHeader({ locale, labels }: { locale: Locale; labels:
             aria-haspopup="true"
             aria-expanded={langOpen}
             aria-controls="lang-menu"
-            aria-label="Til / Язык / Language"
+            aria-label="Til / Язык / Language / 语言"
             onClick={() => setLangOpen((v) => !v)}
           >
             <svg className="flag" aria-hidden="true" focusable="false">
@@ -143,7 +144,7 @@ export default function SiteHeader({ locale, labels }: { locale: Locale; labels:
               <use href="#icon-chevron-down" />
             </svg>
           </button>
-          <div className="lang-menu" id="lang-menu" role="menu" aria-label="Til / Язык / Language">
+          <div className="lang-menu" id="lang-menu" role="menu" aria-label="Til / Язык / Language / 语言">
             {LANGS.map((l) => (
               <Link
                 key={l.code}

@@ -1,0 +1,1806 @@
+{
+  "meta": {
+    "title": "Pharm Way Group — 膳食补充剂（BFQ）注册与进口服务",
+    "description": "Pharm Way Group 是乌兹别克斯坦领先的膳食补充剂（BFQ）注册、进口及清关服务公司。",
+    "keywords": "乌兹别克斯坦膳食补充剂注册, 乌兹别克斯坦膳食补充剂进口, BFQ注册, 中亚法规咨询",
+    "pages": {
+      "home": {
+        "title": "膳食补充剂进口与注册 — 乌兹别克斯坦",
+        "description": "乌兹别克斯坦膳食补充剂（BFQ）注册、进口及法规服务。5年以上经验，50多个成功项目。"
+      },
+      "about": {
+        "title": "关于我们 — Pharm Way Group",
+        "description": "Pharm Way Group 自2019年起深耕乌兹别克斯坦膳食补充剂市场，拥有20多家国际合作伙伴，已注册50多款产品。"
+      },
+      "services": {
+        "title": "我们的服务 — 膳食补充剂（BFQ）注册、进口、法规咨询",
+        "description": "膳食补充剂（BFQ）注册、进口与物流、清关、法规咨询及经销商寻找服务。"
+      },
+      "contact": {
+        "title": "联系我们 — 免费咨询 | Pharm Way Group",
+        "description": "联系 Pharm Way Group。电话：+998 93 062 41 49。地址：塔什干 Shaykhontohur 区 Jangoh 街区。提供免费咨询。"
+      },
+      "partners": {
+        "title": "合作伙伴 — 国际膳食补充剂企业 | Pharm Way Group",
+        "description": "20多家国际合作伙伴，与德国、中国、印度、韩国等国家的生产企业开展合作。"
+      },
+      "blog": {
+        "title": "博客 — 乌兹别克斯坦膳食补充剂资讯 | Pharm Way Group",
+        "description": "乌兹别克斯坦膳食补充剂市场资讯、注册流程、进口规定及其他实用文章。"
+      },
+      "faq": {
+        "title": "常见问题 — 注册与进口 | Pharm Way Group",
+        "description": "关于膳食补充剂注册、进口、所需文件及费用的常见问题解答。"
+      },
+      "testimonials": {
+        "title": "客户评价 — Pharm Way Group",
+        "description": "来自乌兹别克斯坦及中亚地区、曾与 Pharm Way Group 合作的生产商和经销商的真实反馈。"
+      },
+      "certificates": {
+        "title": "证书 — GMP、ISO、许可证 | Pharm Way Group",
+        "description": "Pharm Way Group 持有的GMP、ISO及国家注册证书。如需了解任何证书，欢迎提交咨询。"
+      }
+    },
+    "services": {
+      "bfq-registration": {
+        "title": "乌兹别克斯坦膳食补充剂（BFQ）注册 — Pharm Way Group",
+        "description": "在乌兹别克斯坦快速、合法地完成膳食补充剂注册，周期3–6个月。免费咨询：+998 93 062 41 49"
+      },
+      "certification": {
+        "title": "认证 — GMP、ISO、清真（Halal） | Pharm Way Group",
+        "description": "为膳食补充剂产品获取GMP、ISO 9001及其他国际认证提供专业支持。"
+      },
+      "import-logistics": {
+        "title": "进口与物流 — 膳食补充剂 | Pharm Way Group",
+        "description": "将膳食补充剂从国外进口至乌兹别克斯坦，提供冷链物流及配送服务。"
+      },
+      "customs": {
+        "title": "清关 — 膳食补充剂 | Pharm Way Group",
+        "description": "办理膳食补充剂货物的海关文件，清关流程快速顺畅。"
+      },
+      "regulatory-consulting": {
+        "title": "乌兹别克斯坦法规咨询 — Pharm Way Group",
+        "description": "为膳食补充剂法规事务提供专家建议，专注乌兹别克斯坦及中亚市场。"
+      },
+      "distributor-search": {
+        "title": "寻找经销商 — 乌兹别克斯坦及中亚 | Pharm Way Group",
+        "description": "在乌兹别克斯坦及中亚市场寻找可靠的膳食补充剂经销商。"
+      }
+    }
+  },
+  "nav": {
+    "home": "首页",
+    "about": "关于我们",
+    "services": "服务",
+    "partners": "合作伙伴",
+    "blog": "博客",
+    "process": "流程",
+    "faq": "常见问题",
+    "achievements": "业绩",
+    "contact": "联系我们",
+    "getInTouch": "联系我们",
+    "testimonials": "客户评价",
+    "menu": {
+      "company": "公司",
+      "resources": "资源",
+      "allServices": "全部服务",
+      "ctaButton": "免费咨询",
+      "blogItem": "博客与资讯",
+      "faqItem": "常见问题",
+      "serviceSubtitles": [
+        "膳食补充剂",
+        "GMP、ISO证书",
+        "国际货运",
+        "海关文件",
+        "法律与法规咨询",
+        "寻找可靠合作伙伴"
+      ],
+      "viewAllServices": "查看全部",
+      "helpEyebrow": "不确定需要哪项服务？",
+      "helpTitle": "获取免费咨询",
+      "servicesHeader": "我们的服务"
+    },
+    "certificates": "证书"
+  },
+  "common": {
+    "readMore": "阅读更多",
+    "learnMore": "了解更多",
+    "contactUs": "联系我们",
+    "viewAll": "查看全部",
+    "callUs": "致电我们",
+    "ourServices": "我们的服务"
+  },
+  "footer": {
+    "tagline": "您进入乌兹别克斯坦膳食补充剂市场的可靠通道。",
+    "quickLinks": "快速链接",
+    "ourServices": "我们的服务",
+    "contactInfo": "联系方式",
+    "address": "乌兹别克斯坦，塔什干",
+    "rights": "版权所有。",
+    "newsletterTitle": "获取最新资讯"
+  },
+  "home": {
+    "hero": {
+      "badge": "10年以上经验",
+      "title": "进入膳食补充剂市场的可靠之路",
+      "subtitle": "一站式提供膳食补充剂（BFQ）注册、认证、进口及清关服务。",
+      "ctaPrimary": "免费咨询",
+      "ctaSecondary": "我们的服务",
+      "stat1Value": "50+",
+      "stat1Label": "已注册产品",
+      "stat2Value": "20+",
+      "stat2Label": "国际合作伙伴",
+      "stat3Value": "10+",
+      "stat3Label": "国家",
+      "stat4Value": "98%",
+      "stat4Label": "交易成功率"
+    },
+    "services": {
+      "title": "我们的服务",
+      "subtitle": "从生产商到乌兹别克斯坦市场，我们在每个环节为您的产品提供支持。",
+      "items": [
+        {
+          "title": "膳食补充剂（BFQ）注册",
+          "desc": "快速、合规地完成膳食补充剂注册。"
+        },
+        {
+          "title": "认证",
+          "desc": "协助取得GMP、ISO及其他国际证书。"
+        },
+        {
+          "title": "进口与物流",
+          "desc": "从国外进口并配送膳食补充剂。"
+        },
+        {
+          "title": "清关",
+          "desc": "办理膳食补充剂货物的海关文件。"
+        },
+        {
+          "title": "法规咨询",
+          "desc": "为膳食补充剂法规事务提供专家建议。"
+        },
+        {
+          "title": "寻找经销商",
+          "desc": "在乌兹别克斯坦及中亚寻找可靠的经销商。"
+        }
+      ]
+    },
+    "process": {
+      "title": "注册流程",
+      "subtitle": "四个步骤——简单、透明。",
+      "steps": [
+        {
+          "title": "申请与文件",
+          "desc": "我们准备全套文件并提交申请。"
+        },
+        {
+          "title": "专家审评",
+          "desc": "在主管部委的专家审评阶段全程为您提供支持。"
+        },
+        {
+          "title": "正式批准",
+          "desc": "我们为您取得正式注册证书。"
+        },
+        {
+          "title": "上市销售",
+          "desc": "我们协助搭建分销和销售渠道。"
+        }
+      ]
+    },
+    "whyUs": {
+      "title": "为什么选择 Pharm Way Group？",
+      "subtitle": "速度、专业与全球合作网络是我们的优势。",
+      "items": [
+        {
+          "title": "快速",
+          "desc": "我们缩短注册周期，为您节省时间。"
+        },
+        {
+          "title": "深厚的专业能力",
+          "desc": "团队对法规框架了如指掌。"
+        },
+        {
+          "title": "全球合作网络",
+          "desc": "与10多个国家的生产商直接对接。"
+        },
+        {
+          "title": "全方位服务",
+          "desc": "从注册到销售，真正的一站式服务。"
+        }
+      ]
+    },
+    "stats": {
+      "title": "Pharm Way Group 数据一览"
+    },
+    "partners": {
+      "title": "合作伙伴的信赖",
+      "subtitle": "与生产商、经销商和实验室建立了稳固的合作关系。"
+    },
+    "cta": {
+      "title": "准备将您的产品推向乌兹别克斯坦市场了吗？",
+      "subtitle": "联系我们的专家，获取免费咨询。",
+      "button": "联系我们"
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "关于我们",
+      "subtitle": "乌兹别克斯坦及中亚膳食补充剂市场的可靠合作伙伴",
+      "breadcrumb": "关于我们"
+    },
+    "intro": {
+      "heading": "Pharm Way Group — 全球医药，本地成功",
+      "text": "Pharm Way Group 专注于乌兹别克斯坦及中亚地区的膳食补充剂进口、注册和法规支持，帮助国际生产商可靠、合法、高效地进入当地市场。",
+      "stats": [
+        {
+          "value": "5+",
+          "label": "年经验"
+        },
+        {
+          "value": "50+",
+          "label": "已注册产品"
+        },
+        {
+          "value": "20+",
+          "label": "国际合作伙伴"
+        },
+        {
+          "value": "10+",
+          "label": "服务国家"
+        }
+      ]
+    },
+    "mission": {
+      "title": "我们的使命",
+      "text": "推动符合国际标准的膳食补充剂快速、合法、高效地进入乌兹别克斯坦及中亚市场。"
+    },
+    "vision": {
+      "title": "我们的愿景",
+      "text": "成为中亚领先的膳食补充剂法规与进口服务公司。"
+    },
+    "history": {
+      "title": "公司历程",
+      "milestones": [
+        {
+          "year": "2019",
+          "text": "公司成立"
+        },
+        {
+          "year": "2020",
+          "text": "签署首份国际合作协议"
+        },
+        {
+          "year": "2021",
+          "text": "成功注册10多款产品"
+        },
+        {
+          "year": "2022",
+          "text": "开始拓展中亚市场"
+        },
+        {
+          "year": "2024",
+          "text": "50多款产品，20多家国际合作伙伴"
+        }
+      ]
+    },
+    "values": {
+      "title": "我们的价值观",
+      "items": [
+        {
+          "title": "透明",
+          "desc": "各阶段沟通公开、清晰。"
+        },
+        {
+          "title": "专业",
+          "desc": "由经验丰富的高素质专家组成的团队。"
+        },
+        {
+          "title": "高效",
+          "desc": "大幅缩短注册周期。"
+        },
+        {
+          "title": "可靠",
+          "desc": "与合作伙伴保持稳定、长期的关系。"
+        }
+      ]
+    },
+    "geography": {
+      "title": "业务覆盖范围",
+      "subtitle": "我们开展业务的市场",
+      "mainMarket": "主要市场",
+      "countries": [
+        "乌兹别克斯坦",
+        "哈萨克斯坦",
+        "吉尔吉斯斯坦",
+        "塔吉克斯坦",
+        "土库曼斯坦",
+        "阿塞拜疆"
+      ]
+    }
+  },
+  "contact": {
+    "hero": {
+      "title": "联系我们",
+      "subtitle": "欢迎联系——我们的专家随时为您提供帮助",
+      "breadcrumb": "联系我们"
+    },
+    "info": {
+      "heading": "联系方式",
+      "address": "地址",
+      "addressValue": "塔什干市 Shaykhontohur 区 Jangoh（C-15）街区10号，1号入口",
+      "phone": "电话",
+      "email": "电子邮箱",
+      "hours": "工作时间",
+      "hoursValue": "周一至周五：9:00–18:00",
+      "telegramCta": "通过 Telegram 联系我们",
+      "telegramHandle": "@pharmwaygroup",
+      "whatsappCta": "通过 WhatsApp 联系我们",
+      "whatsappHandle": "+998 93 062 41 49"
+    },
+    "form": {
+      "heading": "给我们留言",
+      "name": "姓名",
+      "phone": "电话号码",
+      "email": "电子邮箱",
+      "company": "公司名称",
+      "serviceType": "服务类型",
+      "selectPlaceholder": "请选择",
+      "otherOption": "其他",
+      "message": "留言内容",
+      "submit": "发送留言",
+      "responseTime": "我们将在24小时内回复",
+      "successTitle": "您的留言已发送",
+      "successMessage": "我们会尽快与您联系。"
+    },
+    "map": {
+      "heading": "我们的位置",
+      "openIn": "在地图中打开",
+      "route": "选择您常用的地图应用获取路线"
+    },
+    "faq": {
+      "title": "常见问题",
+      "items": [
+        {
+          "q": "咨询收费吗？",
+          "a": "不收费，首次咨询完全免费。"
+        },
+        {
+          "q": "注册需要多长时间？",
+          "a": "膳食补充剂注册通常需要3–6个月；药品注册耗时更长。审阅文件后可确定更准确的时间。"
+        },
+        {
+          "q": "需要哪些文件？",
+          "a": "生产商证书、产品规格及其他文件。具体细节我们将在咨询时说明。"
+        },
+        {
+          "q": "服务费用如何计算？",
+          "a": "每个项目单独评估，费用将在免费咨询时确定。"
+        }
+      ]
+    },
+    "cta": {
+      "title": "准备开始合作了吗？",
+      "subtitle": "立即获取免费咨询",
+      "button": "联系我们"
+    }
+  },
+  "partnersPage": {
+    "hero": {
+      "title": "合作伙伴",
+      "subtitle": "与全球领先膳食补充剂企业建立的可信赖合作关系",
+      "breadcrumb": "合作伙伴"
+    },
+    "stats": [
+      {
+        "value": "20+",
+        "label": "国际合作伙伴"
+      },
+      {
+        "value": "10+",
+        "label": "国家"
+      },
+      {
+        "value": "50+",
+        "label": "已注册产品"
+      },
+      {
+        "value": "5+",
+        "label": "年合作经验"
+      }
+    ],
+    "detail": "了解更多",
+    "tabs": [
+      {
+        "label": "生产商",
+        "items": [
+          {
+            "name": "PharmaCorp International",
+            "flag": "🇩🇪",
+            "country": "德国",
+            "desc": "通过GMP认证的膳食补充剂生产商"
+          },
+          {
+            "name": "BioMed Solutions",
+            "flag": "🇨🇳",
+            "country": "中国",
+            "desc": "膳食补充剂生产商"
+          },
+          {
+            "name": "MedTech Industries",
+            "flag": "🇮🇳",
+            "country": "印度",
+            "desc": "膳食补充剂及原料生产商"
+          },
+          {
+            "name": "EuroPharma AG",
+            "flag": "🇨🇭",
+            "country": "瑞士",
+            "desc": "专业膳食补充剂产品"
+          },
+          {
+            "name": "KoreaMed Co.",
+            "flag": "🇰🇷",
+            "country": "韩国",
+            "desc": "医疗器械与诊断产品"
+          },
+          {
+            "name": "TurkPharma",
+            "flag": "🇹🇷",
+            "country": "土耳其",
+            "desc": "膳食补充剂生产商"
+          }
+        ]
+      },
+      {
+        "label": "经销商",
+        "items": [
+          {
+            "name": "CentralAsia Pharma",
+            "flag": "🇰🇿",
+            "country": "哈萨克斯坦",
+            "desc": "中亚领先的经销商"
+          },
+          {
+            "name": "UzMed Distribution",
+            "flag": "🇺🇿",
+            "country": "乌兹别克斯坦",
+            "desc": "本地分销网络"
+          },
+          {
+            "name": "SilkRoad Medical",
+            "flag": "🇦🇿",
+            "country": "阿塞拜疆",
+            "desc": "覆盖高加索及中亚地区的经销商"
+          },
+          {
+            "name": "GlobalMed Partners",
+            "flag": "🇦🇪",
+            "country": "阿联酋",
+            "desc": "国际分销公司"
+          }
+        ]
+      },
+      {
+        "label": "实验室",
+        "items": [
+          {
+            "name": "CertLab International",
+            "flag": "🇩🇪",
+            "country": "德国",
+            "desc": "获得国际认可的检测实验室"
+          },
+          {
+            "name": "BioTest Central",
+            "flag": "🇵🇱",
+            "country": "波兰",
+            "desc": "膳食补充剂质量控制实验室"
+          },
+          {
+            "name": "AsiaQuality Lab",
+            "flag": "🇸🇬",
+            "country": "新加坡",
+            "desc": "GMP及ISO标准认证"
+          }
+        ]
+      },
+      {
+        "label": "膳食补充剂企业",
+        "items": [
+          {
+            "name": "RegPharma Consulting",
+            "flag": "🇬🇧",
+            "country": "英国",
+            "desc": "法规事务专家"
+          },
+          {
+            "name": "MedReg Services",
+            "flag": "🇷🇺",
+            "country": "俄罗斯",
+            "desc": "面向独联体国家的法规服务"
+          },
+          {
+            "name": "PharmaLink EU",
+            "flag": "🇳🇱",
+            "country": "荷兰",
+            "desc": "欧洲市场合作伙伴"
+          },
+          {
+            "name": "EastMed Alliance",
+            "flag": "🇯🇵",
+            "country": "日本",
+            "desc": "日本膳食补充剂企业代表"
+          }
+        ]
+      }
+    ],
+    "becomePartner": {
+      "title": "想成为我们的合作伙伴吗？",
+      "subtitle": "我们与国际生产商、经销商和实验室开展合作",
+      "benefits": [
+        "进入乌兹别克斯坦及中亚市场",
+        "全面的法规支持",
+        "专业的文件服务",
+        "快速高效的注册流程",
+        "深入了解当地市场"
+      ],
+      "form": {
+        "company": "公司名称",
+        "contactPerson": "联系人",
+        "phone": "电话",
+        "message": "留言内容",
+        "submit": "提交申请",
+        "successTitle": "我们已收到您的申请",
+        "successMessage": "我们会尽快与您联系。"
+      }
+    },
+    "whyPartner": {
+      "title": "为什么与我们合作？",
+      "items": [
+        {
+          "title": "可信赖的中间方",
+          "desc": "多年来在乌兹别克斯坦与国际市场之间架起桥梁。"
+        },
+        {
+          "title": "流程快速",
+          "desc": "以最短时间完成文件准备与注册。"
+        },
+        {
+          "title": "广泛的网络",
+          "desc": "覆盖10多个国家、拥有20多家国际合作伙伴的强大网络。"
+        }
+      ]
+    },
+    "cta": {
+      "title": "准备开始合作了吗？",
+      "button": "联系我们"
+    }
+  },
+  "servicesPage": {
+    "hero": {
+      "title": "我们的服务",
+      "subtitle": "面向乌兹别克斯坦及中亚膳食补充剂市场的全方位服务",
+      "breadcrumb": "服务"
+    },
+    "detailLabel": "了解更多",
+    "process": {
+      "title": "我们如何工作？",
+      "steps": [
+        {
+          "title": "咨询",
+          "desc": "联系我们获取免费咨询"
+        },
+        {
+          "title": "分析",
+          "desc": "我们审查您的产品和文件"
+        },
+        {
+          "title": "签约",
+          "desc": "我们商定服务条款"
+        },
+        {
+          "title": "执行",
+          "desc": "我们为您办理每个环节"
+        },
+        {
+          "title": "成果",
+          "desc": "您的产品成功进入市场"
+        }
+      ]
+    }
+  },
+  "serviceDetail": {
+    "breadcrumbServices": "服务",
+    "overviewHeading": "服务简介",
+    "benefitsHeading": "主要优势",
+    "processHeading": "流程步骤",
+    "documentsHeading": "所需文件",
+    "timelineLabel": "周期",
+    "priceLabel": "价格",
+    "priceValue": "按项目单独报价，在免费咨询时确定",
+    "faqHeading": "常见问题",
+    "ctaTitle": "想进一步了解这项服务？",
+    "ctaButton": "免费咨询",
+    "items": {
+      "bfq-registration": {
+        "overview": [
+          "在乌兹别克斯坦市场合法销售维生素、矿物质及其他膳食补充剂，必须完成膳食补充剂（BFQ/БАД）注册。",
+          "这一流程有其特定要求——从成分分析到取得许可证，我们全程提供协助。",
+          "凭借快速、透明的工作方式，您的产品能以最短时间进入市场。"
+        ],
+        "benefits": [
+          "快速提交申请",
+          "协助完成实验室检测",
+          "预先核查成分合规性",
+          "价格透明",
+          "持续的咨询支持"
+        ],
+        "process": [
+          "申请",
+          "文件审查",
+          "实验室检测",
+          "注册",
+          "许可证"
+        ],
+        "documents": [
+          "成分证明",
+          "安全性数据",
+          "生产商许可证",
+          "包装规格"
+        ],
+        "timeline": "3–6个月",
+        "faq": [
+          {
+            "q": "膳食补充剂与药品有什么区别？",
+            "a": "膳食补充剂用于补充营养而非治疗疾病，注册要求也相对简单。"
+          },
+          {
+            "q": "哪些膳食补充剂被禁止？",
+            "a": "含有未经批准的物质或超出允许剂量的产品不予注册。"
+          },
+          {
+            "q": "是否需要额外的进口许可？",
+            "a": "注册后可能还需要额外的进口证书——我们会根据具体情况进行评估。"
+          },
+          {
+            "q": "咨询收费吗？",
+            "a": "不收费，首次咨询完全免费。"
+          }
+        ]
+      },
+      "certification": {
+        "overview": [
+          "我们的认证服务可证明您的产品符合GMP、ISO及其他国际质量标准。",
+          "这些证书不仅能在乌兹别克斯坦，也能在整个中亚市场为您赢得信任和竞争优势。",
+          "从审核到后续监督，我们的专家在每个阶段为您提供支持。"
+        ],
+        "benefits": [
+          "与国际标准接轨",
+          "管理审核流程",
+          "专业准备文件",
+          "持续监督以维持认证",
+          "提升竞争力"
+        ],
+        "process": [
+          "审核",
+          "文件准备",
+          "审查",
+          "颁发证书",
+          "监督"
+        ],
+        "documents": [
+          "生产工艺说明",
+          "质量控制体系",
+          "实验室检测结果"
+        ],
+        "timeline": "2–4个月",
+        "faq": [
+          {
+            "q": "可以办理哪些证书？",
+            "a": "我们提供GMP、ISO 9001及其他国际公认质量标准的认证服务。"
+          },
+          {
+            "q": "证书有效期多长？",
+            "a": "证书通常有效期为3年，到期后需重新审核。"
+          },
+          {
+            "q": "审核如何进行？",
+            "a": "审核员会到生产现场检查，或基于文件进行远程评估。"
+          },
+          {
+            "q": "咨询收费吗？",
+            "a": "不收费，首次咨询完全免费。"
+          }
+        ]
+      },
+      "import-logistics": {
+        "overview": [
+          "我们的进口与物流服务确保膳食补充剂从国外安全、准时送达。",
+          "对于需要冷链的产品，我们会安排特殊运输条件。",
+          "从签订合同到送达仓库，我们把控每个环节。"
+        ],
+        "benefits": [
+          "国际运输网络",
+          "冷链物流",
+          "实时货物追踪",
+          "运输保险",
+          "与清关快速衔接"
+        ],
+        "process": [
+          "签订合同",
+          "货物发运",
+          "海关",
+          "检疫检查",
+          "交付"
+        ],
+        "documents": [
+          "发票",
+          "装箱单",
+          "质量证书",
+          "原产地证书"
+        ],
+        "timeline": "2–6周",
+        "faq": [
+          {
+            "q": "是否承运冷链货物？",
+            "a": "是的，我们为需要温控的产品提供专用运输。"
+          },
+          {
+            "q": "运输时间如何确定？",
+            "a": "根据国家、货量和运输方式不同，通常为2至6周。"
+          },
+          {
+            "q": "货物有保险吗？",
+            "a": "有，所有货物在运输期间均有保险保障。"
+          },
+          {
+            "q": "咨询收费吗？",
+            "a": "不收费，首次咨询完全免费。"
+          }
+        ]
+      },
+      "customs": {
+        "overview": [
+          "我们的清关服务确保膳食补充剂货物快速、顺利地通关。",
+          "任何申报错误都可能导致货物延误——因此我们会提前仔细核查文件。",
+          "我们经验丰富的报关员快速、准确地完成全部清关手续。"
+        ],
+        "benefits": [
+          "经验丰富的报关员",
+          "及早发现文件错误",
+          "快速办理申报",
+          "与海关部门直接沟通",
+          "尽量减少意外延误"
+        ],
+        "process": [
+          "文件准备",
+          "海关申报",
+          "查验",
+          "清关",
+          "货物放行"
+        ],
+        "documents": [
+          "报关单",
+          "发票",
+          "运单",
+          "许可文件"
+        ],
+        "timeline": "3–10个工作日",
+        "faq": [
+          {
+            "q": "清关需要多长时间？",
+            "a": "文件齐全的情况下，通常需要3至10个工作日。"
+          },
+          {
+            "q": "需要哪些文件？",
+            "a": "需要报关单、发票、运单以及与产品相关的许可文件。"
+          },
+          {
+            "q": "如果货物未通过查验怎么办？",
+            "a": "对于查验中发现的任何问题，我们会立即采取纠正措施。"
+          },
+          {
+            "q": "咨询收费吗？",
+            "a": "不收费，首次咨询完全免费。"
+          }
+        ]
+      },
+      "regulatory-consulting": {
+        "overview": [
+          "法规咨询服务为膳食补充剂行业复杂的法律和法规问题提供专家建议。",
+          "从进入市场到适应法规变化，我们为您制定战略路线图。",
+          "通过长期合作，我们帮助降低贵公司的法规风险。"
+        ],
+        "benefits": [
+          "深厚的法律专业知识",
+          "制定个性化策略",
+          "及时通报法规变化",
+          "及早识别风险",
+          "长期合作"
+        ],
+        "process": [
+          "问题分析",
+          "制定策略",
+          "实施",
+          "监督",
+          "报告"
+        ],
+        "documents": [
+          "相关文件（视项目而定）"
+        ],
+        "timeline": "长期合作",
+        "faq": [
+          {
+            "q": "咨询服务如何开始？",
+            "a": "我们从一次免费咨询开始，了解贵公司的需求。"
+          },
+          {
+            "q": "可以只做一次性咨询吗？",
+            "a": "可以，我们也提供针对具体问题的一次性咨询。"
+          },
+          {
+            "q": "涵盖哪些领域？",
+            "a": "我们就注册、认证、进口及其他法规领域提供咨询。"
+          },
+          {
+            "q": "咨询收费吗？",
+            "a": "不收费，首次咨询完全免费。"
+          }
+        ]
+      },
+      "distributor-search": {
+        "overview": [
+          "我们的经销商寻找服务帮助您在乌兹别克斯坦及中亚为产品找到可靠的销售伙伴。",
+          "依托广泛的合作伙伴网络，您的产品可通过合适的渠道触达目标客户。",
+          "从谈判到签约，我们全程负责。"
+        ],
+        "benefits": [
+          "广泛的经销商网络",
+          "基于市场分析进行筛选",
+          "专业的谈判支持",
+          "保障合同条款",
+          "合作关系监督"
+        ],
+        "process": [
+          "市场分析",
+          "潜在合作伙伴名单",
+          "谈判",
+          "签约",
+          "监督"
+        ],
+        "documents": [
+          "公司简介",
+          "产品目录",
+          "价格表"
+        ],
+        "timeline": "1–3个月",
+        "faq": [
+          {
+            "q": "如何选择经销商？",
+            "a": "根据市场份额、声誉及与产品的匹配度，筛选最合适的候选者。"
+          },
+          {
+            "q": "可以与多家经销商合作吗？",
+            "a": "可以，视产品类型而定，可与多家区域经销商建立合作。"
+          },
+          {
+            "q": "合同条款由谁决定？",
+            "a": "合同条款由双方共同协商，兼顾双方利益。"
+          },
+          {
+            "q": "咨询收费吗？",
+            "a": "不收费，首次咨询完全免费。"
+          }
+        ]
+      }
+    }
+  },
+  "faqPage": {
+    "hero": {
+      "title": "常见问题",
+      "subtitle": "最常见问题的解答",
+      "breadcrumb": "常见问题"
+    },
+    "search": {
+      "placeholder": "搜索问题……",
+      "resultsFound": "找到 {count} 个问题",
+      "noResults": "未找到相关内容，请直接与我们联系。"
+    },
+    "categories": {
+      "all": "全部问题",
+      "registration": "注册",
+      "documents": "文件",
+      "pricing": "费用与周期",
+      "logistics": "进口与物流",
+      "general": "一般问题"
+    },
+    "items": [
+      {
+        "category": "registration",
+        "q": "膳食补充剂（BFQ）注册需要多长时间？",
+        "a": "膳食补充剂（BFQ）注册通常需要3–6个月，我们会跟进流程的每个阶段。"
+      },
+      {
+        "category": "registration",
+        "q": "注册证书的有效期是几年？",
+        "a": "在乌兹别克斯坦，膳食补充剂许可证的有效期为5年，药品注册证书的有效期同样为5年。建议至少在到期前6个月启动续期。"
+      },
+      {
+        "category": "registration",
+        "q": "GMP证书是否为强制要求？",
+        "a": "药品为强制要求：自2026年1月1日起，药品注册和续期须持有国家GMP证书（通过认可程序注册的产品及经世界卫生组织（WHO）预认证的产品除外）。膳食补充剂不强制要求GMP，但自2028年1月1日起，申请膳食补充剂许可证须建立HACCP体系。"
+      },
+      {
+        "category": "registration",
+        "q": "如何办理再注册？",
+        "a": "再注册流程与首次注册类似，但通常更快。需更新文件包并重新接受审评。"
+      },
+      {
+        "category": "registration",
+        "q": "可以同时注册多个产品吗？",
+        "a": "可以，多个产品的申请可同时提交，通常能节省时间和费用。"
+      },
+      {
+        "category": "registration",
+        "q": "外国公司可以自行注册吗？",
+        "a": "在乌兹别克斯坦注册医药产品，须通过当地代表或合作公司提出申请。Pharm Way Group 承担的正是这一角色。"
+      },
+      {
+        "category": "documents",
+        "q": "注册所需的主要文件有哪些？",
+        "a": "膳食补充剂：生产商授权书、安全性文件或原产国注册文件、成分表、乌兹别克语包装设计稿以及实验室检测结论。药品：CTD格式的电子注册档案、GMP文件、原产国注册文件以及样品。"
+      },
+      {
+        "category": "documents",
+        "q": "文件应使用哪种语言？",
+        "a": "文件须以乌兹别克语或俄语提交，其他语言的文件须附经公证的译文。"
+      },
+      {
+        "category": "documents",
+        "q": "文件需要公证吗？",
+        "a": "需要，大多数文件须附经公证的译文提交。我们也会全程协助办理。"
+      },
+      {
+        "category": "documents",
+        "q": "文件有有效期吗？",
+        "a": "有，大多数证书和文件都有有效期。例如，GMP证书通常有效期为3年。我们会核查您的文件是否在有效期内。"
+      },
+      {
+        "category": "documents",
+        "q": "是否接受电子文件？",
+        "a": "初始阶段可审阅电子副本，但正式流程需提供原件或经公证的副本。"
+      },
+      {
+        "category": "pricing",
+        "q": "你们的服务费用是多少？",
+        "a": "费用根据项目复杂程度、产品类型和服务范围单独确定。您可在免费咨询时获得准确报价。"
+      },
+      {
+        "category": "pricing",
+        "q": "如何付款？",
+        "a": "按合同分阶段付款，通常先支付首付款，项目完成后支付余款。"
+      },
+      {
+        "category": "pricing",
+        "q": "咨询收费吗？",
+        "a": "不收费，首次咨询完全免费。我们会了解您的产品和需求，然后提供服务方案。"
+      },
+      {
+        "category": "pricing",
+        "q": "流程能否提前完成？",
+        "a": "我们始终力争在约定期限前完成，但政府部门的办理速度也起着重要作用。"
+      },
+      {
+        "category": "logistics",
+        "q": "进口需要哪些许可？",
+        "a": "药品：乌兹别克斯坦注册证书、进口商的药品经营（批发）许可证、数字标识码以及海关文件。膳食补充剂：有效的许可证、乌兹别克语标签以及每批货物的卫生防疫结论。我们在每个环节提供协助。"
+      },
+      {
+        "category": "logistics",
+        "q": "可以从哪些国家进口产品？",
+        "a": "乌兹别克斯坦可从世界任何国家进口医药产品，主要要求是该产品已在原产国获批并取得认证。"
+      },
+      {
+        "category": "logistics",
+        "q": "冷链产品有特殊要求吗？",
+        "a": "有，生物制品和部分药品须满足冷链要求。我们通过专业物流合作伙伴全面满足这些要求。"
+      },
+      {
+        "category": "logistics",
+        "q": "清关遇到问题怎么办？",
+        "a": "我们经验丰富的专家全程跟进清关流程，一旦出现问题立即解决。"
+      },
+      {
+        "category": "general",
+        "q": "Pharm Way Group 与哪些国家合作？",
+        "a": "我们主要服务乌兹别克斯坦市场，同时在哈萨克斯坦、吉尔吉斯斯坦、塔吉克斯坦、土库曼斯坦和阿塞拜疆开展业务。"
+      },
+      {
+        "category": "general",
+        "q": "如何成为合作伙伴？",
+        "a": "请通过电话、电子邮件或 Telegram 联系我们，我们将在免费咨询中探讨合作机会。"
+      },
+      {
+        "category": "general",
+        "q": "贵公司有多少经验？",
+        "a": "Pharm Way Group 自2019年起开展业务。5年多来，我们已成功注册50多款产品，并与20多家国际合作伙伴合作。"
+      }
+    ],
+    "stillQuestions": {
+      "title": "没有找到您要的答案？",
+      "subtitle": "我们的专家随时为您提供帮助",
+      "consultBtn": "免费咨询",
+      "telegramBtn": "通过 Telegram 联系我们"
+    },
+    "cta": {
+      "title": "准备开始合作了吗？",
+      "button": "联系我们"
+    }
+  },
+  "blog": {
+    "hero": {
+      "title": "新闻与文章",
+      "subtitle": "医药行业最新动态、分析与实用资讯",
+      "breadcrumb": "博客"
+    },
+    "search": {
+      "placeholder": "搜索文章……",
+      "noResults": "未找到与此搜索相关的文章。"
+    },
+    "categories": {
+      "all": "全部",
+      "registration": "注册",
+      "import": "进口",
+      "baa": "膳食补充剂",
+      "medicalDevices": "医疗器械",
+      "regulatory": "法规事务",
+      "news": "新闻"
+    },
+    "readMore": "阅读全文",
+    "pagination": {
+      "prev": "上一页",
+      "next": "下一页",
+      "showing": "共6篇文章，当前显示6篇"
+    },
+    "newsletter": {
+      "title": "及时获取最新资讯",
+      "subtitle": "医药行业最新新闻与文章，直接发送到您的邮箱",
+      "placeholder": "您的电子邮箱",
+      "button": "订阅",
+      "disclaimer": "我们不发送垃圾邮件，您可随时退订。",
+      "successMessage": "订阅成功！感谢您的关注。"
+    },
+    "cta": {
+      "title": "对我们的文章有疑问？",
+      "button": "联系我们"
+    },
+    "sidebar": {
+      "ctaTitle": "免费咨询",
+      "ctaSubtitle": "我们的专家随时为您解答问题",
+      "ctaButton": "联系我们",
+      "recentTitle": "最新文章",
+      "categoriesTitle": "分类",
+      "tagsTitle": "标签"
+    },
+    "relatedTitle": "相关文章",
+    "backLink": "全部文章",
+    "shareLabel": "分享",
+    "copyLink": "复制链接",
+    "copied": "已复制！",
+    "posts": [
+      {
+        "slug": "ozbekistonda-dori-vositalarini-royxatdan-otkazish",
+        "category": "registration",
+        "title": "乌兹别克斯坦药品注册：2024年新要求",
+        "excerpt": "乌兹别克斯坦卫生部对医药产品注册流程作出了多项重要调整……",
+        "date": "2024年12月15日",
+        "readTime": "8分钟",
+        "author": "Pharm Way Group",
+        "tags": [
+          "注册",
+          "药品",
+          "乌兹别克斯坦"
+        ],
+        "content": [
+          {
+            "type": "heading",
+            "text": "引言"
+          },
+          {
+            "type": "paragraph",
+            "text": "近年来，乌兹别克斯坦的医药产品注册流程发生了显著变化。卫生部推出的新规旨在使该流程更加接近国际标准。"
+          },
+          {
+            "type": "heading",
+            "text": "主要要求"
+          },
+          {
+            "type": "paragraph",
+            "text": "自2024年起，所有进口药品均须提供GMP证书，同时还需提交额外的产品安全性报告。"
+          },
+          {
+            "type": "heading",
+            "text": "所需文件"
+          },
+          {
+            "type": "list",
+            "items": [
+              "生产企业许可证",
+              "GMP证书",
+              "产品质量标准",
+              "临床试验数据（如需）",
+              "包装和标签样品"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "办理步骤"
+          },
+          {
+            "type": "list",
+            "ordered": true,
+            "items": [
+              "第1步：准备文件并办理公证",
+              "第2步：向卫生部提交申请",
+              "第3步：接受审评",
+              "第4步：领取注册证书"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "结语"
+          },
+          {
+            "type": "paragraph",
+            "text": "提前备齐全部文件并与经验丰富的合作伙伴合作，是注册成功的关键。Pharm Way Group将在每个环节为您提供支持。"
+          }
+        ]
+      },
+      {
+        "slug": "bfq-registration-guide",
+        "category": "baa",
+        "title": "膳食补充剂注册需要多长时间？完整指南",
+        "excerpt": "详细介绍乌兹别克斯坦膳食补充剂的注册流程、所需文件及办理时限……",
+        "date": "2024年12月10日",
+        "readTime": "6分钟",
+        "author": "Pharm Way Group",
+        "tags": [
+          "膳食补充剂",
+          "注册",
+          "文件"
+        ],
+        "content": [
+          {
+            "type": "heading",
+            "text": "引言"
+          },
+          {
+            "type": "paragraph",
+            "text": "在乌兹别克斯坦，膳食补充剂的注册比药品简单，但也有其特定要求。"
+          },
+          {
+            "type": "heading",
+            "text": "主要要求"
+          },
+          {
+            "type": "paragraph",
+            "text": "膳食补充剂产品须附有安全性证书和成分分析结果，并单独检查成分中是否含有违禁物质。"
+          },
+          {
+            "type": "heading",
+            "text": "所需文件"
+          },
+          {
+            "type": "list",
+            "items": [
+              "产品成分信息",
+              "质量证书",
+              "生产国出具的许可文件",
+              "包装样品"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "办理步骤"
+          },
+          {
+            "type": "list",
+            "ordered": true,
+            "items": [
+              "第1步：收集并翻译文件",
+              "第2步：进行实验室检测",
+              "第3步：列入国家注册登记册"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "结语"
+          },
+          {
+            "type": "paragraph",
+            "text": "文件准备得当的情况下，膳食补充剂注册通常可在3–6个月内完成。"
+          }
+        ]
+      },
+      {
+        "slug": "import-documents",
+        "category": "import",
+        "title": "进口医药产品所需文件",
+        "excerpt": "从国外向乌兹别克斯坦进口药品所需的文件清单及通关流程……",
+        "date": "2024年12月5日",
+        "readTime": "5分钟",
+        "author": "Pharm Way Group",
+        "tags": [
+          "进口",
+          "文件",
+          "海关"
+        ],
+        "content": [
+          {
+            "type": "heading",
+            "text": "引言"
+          },
+          {
+            "type": "paragraph",
+            "text": "从国外向乌兹别克斯坦进口药品，需要与多个政府部门打交道。"
+          },
+          {
+            "type": "heading",
+            "text": "主要要求"
+          },
+          {
+            "type": "paragraph",
+            "text": "进口企业须持有进口许可证以及该产品的注册证书。"
+          },
+          {
+            "type": "heading",
+            "text": "所需文件"
+          },
+          {
+            "type": "list",
+            "items": [
+              "进口合同",
+              "注册证书",
+              "报关单",
+              "原产地证书",
+              "质量证书"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "办理步骤"
+          },
+          {
+            "type": "list",
+            "ordered": true,
+            "items": [
+              "第1步：签订合同并办理相关文件",
+              "第2步：提交报关单",
+              "第3步：通过查验并提取货物"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "结语"
+          },
+          {
+            "type": "paragraph",
+            "text": "文件齐全且准确的情况下，通关流程可在几天内完成。"
+          }
+        ]
+      },
+      {
+        "slug": "central-asia-pharma-2025",
+        "category": "news",
+        "title": "中亚医药市场：2025年展望",
+        "excerpt": "该地区医药市场的增长趋势、新机遇以及外国投资者需要了解的关键信息……",
+        "date": "2024年12月1日",
+        "readTime": "10分钟",
+        "author": "Pharm Way Group",
+        "tags": [
+          "中亚",
+          "市场",
+          "趋势"
+        ],
+        "content": [
+          {
+            "type": "heading",
+            "text": "引言"
+          },
+          {
+            "type": "paragraph",
+            "text": "近年来，中亚地区的医药行业保持稳定增长。"
+          },
+          {
+            "type": "heading",
+            "text": "主要趋势"
+          },
+          {
+            "type": "paragraph",
+            "text": "乌兹别克斯坦、哈萨克斯坦和吉尔吉斯斯坦的市场正在为外国投资者创造新的机遇。旨在发展本地生产的政府计划也发挥着重要作用。"
+          },
+          {
+            "type": "list",
+            "items": [
+              "仿制药份额不断上升",
+              "对本地生产的投资",
+              "数字化与电子注册"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "机遇"
+          },
+          {
+            "type": "list",
+            "ordered": true,
+            "items": [
+              "1. 建立本地合作伙伴关系",
+              "2. 扩大分销网络",
+              "3. 利用数字化销售渠道"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "结语"
+          },
+          {
+            "type": "paragraph",
+            "text": "预计到2025年，该地区市场将更加开放，竞争也将更加激烈。"
+          }
+        ]
+      },
+      {
+        "slug": "gmp-certificate-guide",
+        "category": "regulatory",
+        "title": "GMP证书：为何重要以及如何获取",
+        "excerpt": "良好生产规范（GMP）证书对医药生产企业意味着什么，以及获取该证书的流程……",
+        "date": "2024年11月25日",
+        "readTime": "7分钟",
+        "author": "Pharm Way Group",
+        "tags": [
+          "GMP",
+          "证书",
+          "质量"
+        ],
+        "content": [
+          {
+            "type": "heading",
+            "text": "引言"
+          },
+          {
+            "type": "paragraph",
+            "text": "良好生产规范（GMP）证书是确认医药生产质量的国际标准。"
+          },
+          {
+            "type": "heading",
+            "text": "主要要求"
+          },
+          {
+            "type": "paragraph",
+            "text": "要获得该证书，生产设施必须符合既定的卫生和质量控制要求。"
+          },
+          {
+            "type": "heading",
+            "text": "所需文件"
+          },
+          {
+            "type": "list",
+            "items": [
+              "生产工艺描述",
+              "质量控制体系文件",
+              "原料来源信息"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "办理步骤"
+          },
+          {
+            "type": "list",
+            "ordered": true,
+            "items": [
+              "第1步：预审核",
+              "第2步：整改发现的缺陷",
+              "第3步：正式认证检查"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "结语"
+          },
+          {
+            "type": "paragraph",
+            "text": "没有GMP证书，药品就无法进入大多数市场。"
+          }
+        ]
+      },
+      {
+        "slug": "medical-devices-registration",
+        "category": "registration",
+        "title": "医疗器械注册：分步指南",
+        "excerpt": "乌兹别克斯坦医疗设备和器械国家注册流程的各个阶段……",
+        "date": "2024年11月20日",
+        "readTime": "9分钟",
+        "author": "Pharm Way Group",
+        "tags": [
+          "医疗器械",
+          "注册"
+        ],
+        "content": [
+          {
+            "type": "heading",
+            "text": "引言"
+          },
+          {
+            "type": "paragraph",
+            "text": "在乌兹别克斯坦，医疗设备和器械的注册程序与药品不同。"
+          },
+          {
+            "type": "heading",
+            "text": "主要要求"
+          },
+          {
+            "type": "paragraph",
+            "text": "产品按风险等级分为不同类别，每一类别均有单独的要求。"
+          },
+          {
+            "type": "heading",
+            "text": "所需文件"
+          },
+          {
+            "type": "list",
+            "items": [
+              "技术文件",
+              "质量证书（ISO 13485）",
+              "使用说明书",
+              "临床评价报告（如需）"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "办理步骤"
+          },
+          {
+            "type": "list",
+            "ordered": true,
+            "items": [
+              "第1步：确定产品类别",
+              "第2步：提交技术文件",
+              "第3步：审评与注册"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "结语"
+          },
+          {
+            "type": "paragraph",
+            "text": "正确分类可大大加快办理进度。"
+          }
+        ]
+      },
+      {
+        "slug": "customs-mistakes",
+        "category": "import",
+        "title": "清关：常见错误及规避方法",
+        "excerpt": "进口医药产品时清关中最常见的问题及解决方案……",
+        "date": "2024年11月15日",
+        "readTime": "6分钟",
+        "author": "Pharm Way Group",
+        "tags": [
+          "海关",
+          "进口",
+          "错误"
+        ],
+        "content": [
+          {
+            "type": "heading",
+            "text": "引言"
+          },
+          {
+            "type": "paragraph",
+            "text": "许多企业在办理医药货物清关时都会犯同样的错误。"
+          },
+          {
+            "type": "heading",
+            "text": "最常见的错误"
+          },
+          {
+            "type": "paragraph",
+            "text": "文件不一致和商品归类错误是最常见的问题。"
+          },
+          {
+            "type": "list",
+            "items": [
+              "各文件数据不一致",
+              "商品编码（HS编码）错误",
+              "证书已过期",
+              "未满足包装要求"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "如何避免"
+          },
+          {
+            "type": "list",
+            "ordered": true,
+            "items": [
+              "1. 提前核查文件",
+              "2. 与经验丰富的报关行合作",
+              "3. 跟踪所有证书的有效期"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "结语"
+          },
+          {
+            "type": "paragraph",
+            "text": "提前做好准备，可避免在海关延误。"
+          }
+        ]
+      }
+    ],
+    "views": "{count}"
+  },
+  "testimonialsPage": {
+    "hero": {
+      "title": "客户评价",
+      "subtitle": "使用过我们服务的合作伙伴的反馈",
+      "breadcrumb": "客户评价"
+    },
+    "stats": [
+      {
+        "value": "4.9/5",
+        "label": "平均评分"
+      },
+      {
+        "value": "50+",
+        "label": "客户评价"
+      },
+      {
+        "value": "20+",
+        "label": "长期合作伙伴"
+      },
+      {
+        "value": "98%",
+        "label": "客户满意度"
+      }
+    ],
+    "featured": {
+      "quote": "与Pharm Way Group合作是我们公司进入乌兹别克斯坦市场的关键一步。专业的团队、高效的服务和全程支持——我们取得的成果甚至超出了预期。",
+      "name": "Mikhail Kovalenko",
+      "role": "PharmaCorp International首席执行官",
+      "flag": "🇩🇪",
+      "country": "德国"
+    },
+    "categories": {
+      "all": "全部",
+      "manufacturers": "生产企业",
+      "distributors": "经销商",
+      "international": "国际企业",
+      "local": "本地合作伙伴"
+    },
+    "testimonials": [
+      {
+        "quote": "注册流程比我们预期的更快、更顺利。所有文件都准备得非常专业，整个过程中我们都能及时了解进展。",
+        "name": "Li Wei",
+        "role": "出口总监",
+        "company": "BioMed Solutions",
+        "flag": "🇨🇳",
+        "country": "中国",
+        "category": "manufacturers"
+      },
+      {
+        "quote": "我们委托Pharm Way Group在乌兹别克斯坦注册膳食补充剂。所有文件在4个月内全部办妥——这是我们迄今为止最好的成绩。",
+        "name": "Priya Sharma",
+        "role": "法规事务经理",
+        "company": "MedTech Industries",
+        "flag": "🇮🇳",
+        "country": "印度",
+        "category": "manufacturers"
+      },
+      {
+        "quote": "进口和物流服务水平非常高。冷链要求得到全面遵守，产品按时送达。",
+        "name": "Ahmed Al-Rashid",
+        "role": "运营总监",
+        "company": "Gulf Medical Trading",
+        "flag": "🇦🇪",
+        "country": "阿联酋",
+        "category": "distributors"
+      },
+      {
+        "quote": "法规咨询服务帮助我们节省了大量时间和资金。专家们对我们提出的每一个问题都给予了完整的解答。",
+        "name": "Hans Mueller",
+        "role": "市场准入总监",
+        "company": "EuroPharma AG",
+        "flag": "🇨🇭",
+        "country": "瑞士",
+        "category": "international"
+      },
+      {
+        "quote": "在我们的医疗器械注册过程中，专业的工作方式和严守时限的态度令我们惊喜。",
+        "name": "Kim Ji-young",
+        "role": "独联体区域经理",
+        "company": "KoreaMed Co.",
+        "flag": "🇰🇷",
+        "country": "韩国",
+        "category": "manufacturers"
+      },
+      {
+        "quote": "Pharm Way Group广泛的合作网络和丰富经验，为我们在中亚市场寻找经销商提供了极大帮助。",
+        "name": "Fatima Yilmaz",
+        "role": "业务拓展",
+        "company": "TurkPharma",
+        "flag": "🇹🇷",
+        "country": "土耳其",
+        "category": "international"
+      },
+      {
+        "quote": "在清关和进口过程中没有遇到任何问题。所有文件都按时准备就绪。",
+        "name": "Alibek Dzhaksybekov",
+        "role": "进口经理",
+        "company": "CentralAsia Pharma",
+        "flag": "🇰🇿",
+        "country": "哈萨克斯坦",
+        "category": "distributors"
+      },
+      {
+        "quote": "在协助获取GMP和ISO证书方面非常专业。文件准备得正确且完整。",
+        "name": "Anna Kowalski",
+        "role": "质量总监",
+        "company": "PharmaLink EU",
+        "flag": "🇵🇱",
+        "country": "波兰",
+        "category": "international"
+      },
+      {
+        "quote": "我们在乌兹别克斯坦市场与Pharm Way Group合作已有3年。他们是我们值得信赖的本地合作伙伴。",
+        "name": "Sardor Nazarov",
+        "role": "总经理",
+        "company": "UzMed Distribution",
+        "flag": "🇺🇿",
+        "country": "乌兹别克斯坦",
+        "category": "local"
+      }
+    ],
+    "video": {
+      "title": "视频评价",
+      "subtitle": "听合作伙伴分享他们的合作体验",
+      "items": [
+        {
+          "title": "PharmaCorp International——进入乌兹别克斯坦市场的经验",
+          "duration": "3:24"
+        },
+        {
+          "title": "BioMed Solutions——膳食补充剂注册流程",
+          "duration": "2:48"
+        },
+        {
+          "title": "KoreaMed——医疗器械注册",
+          "duration": "4:02"
+        }
+      ]
+    },
+    "trust": {
+      "title": "证书与会员资格",
+      "badges": [
+        "ISO 9001:2015",
+        "GMP认证",
+        "GDP认证",
+        "WHO合作伙伴",
+        "清真认证"
+      ]
+    },
+    "leaveReview": {
+      "title": "发表您的评价",
+      "subtitle": "使用过我们的服务？欢迎分享您的体验",
+      "ratingLabel": "您的评分",
+      "name": "姓名",
+      "company": "公司",
+      "role": "职位",
+      "country": "国家",
+      "message": "评价内容",
+      "submit": "提交评价",
+      "successTitle": "谢谢！",
+      "successMessage": "您的评价已成功提交。"
+    },
+    "cta": {
+      "title": "加入我们成功合作伙伴的行列",
+      "button": "联系我们"
+    }
+  },
+  "certificatesPage": {
+    "hero": {
+      "title": "证书与许可证",
+      "subtitle": "证明我们符合国际质量标准的官方文件",
+      "breadcrumb": "证书"
+    },
+    "categories": {
+      "all": "全部",
+      "registration": "注册",
+      "gmp": "GMP",
+      "iso": "ISO",
+      "license": "许可证"
+    },
+    "items": [
+      {
+        "title": "GMP证书",
+        "issuer": "EU GMP / PIC/S",
+        "category": "gmp",
+        "date": "2023",
+        "description": "确认符合良好生产规范（GMP）要求的国际证书。",
+        "details": "该证书确认膳食补充剂的生产、储存和运输过程完全符合国际GMP（良好生产规范）标准。该证书每年接受审查并续期。"
+      },
+      {
+        "title": "ISO 9001:2015",
+        "issuer": "TÜV SÜD",
+        "category": "iso",
+        "date": "2022",
+        "description": "质量管理体系符合国际标准ISO 9001:2015。",
+        "details": "ISO 9001:2015证书确认，我公司的质量管理体系是依据客户要求、法律法规及持续改进原则建立的。"
+      },
+      {
+        "title": "ISO 13485:2016",
+        "issuer": "Bureau Veritas",
+        "category": "iso",
+        "date": "2022",
+        "description": "医疗器械质量管理体系国际证书。",
+        "details": "ISO 13485:2016是适用于医疗器械生产、注册和分销的专项质量管理标准。该证书证明我们在医疗器械领域具备较高的专业水平。"
+      },
+      {
+        "title": "国家注册证书",
+        "issuer": "乌兹别克斯坦卫生部",
+        "category": "registration",
+        "date": "2024",
+        "description": "授予在乌兹别克斯坦共和国注册膳食补充剂权利的官方证书。",
+        "details": "该证书允许我公司在乌兹别克斯坦共和国合法注册和销售膳食补充剂及医疗器械，由国家卫生防疫监督机构颁发。"
+      },
+      {
+        "title": "膳食补充剂注册证书",
+        "issuer": "卫生防疫监督机构",
+        "category": "registration",
+        "date": "2024",
+        "description": "膳食补充剂注册官方证书。",
+        "details": "国家卫生防疫监督机构已确认膳食补充剂的安全性和质量，产品可在乌兹别克斯坦市场合法销售。"
+      },
+      {
+        "title": "膳食补充剂经营许可证",
+        "issuer": "许可证管理局",
+        "category": "license",
+        "date": "2023",
+        "description": "进口和销售膳食补充剂的国家许可证。",
+        "details": "该许可证授予我公司在乌兹别克斯坦境内进口、储存和销售膳食补充剂的权利。国家主管部门会定期对该许可证进行审查。"
+      }
+    ],
+    "modal": {
+      "issuedBy": "颁发机构",
+      "categoryLabel": "类别",
+      "dateLabel": "颁发日期",
+      "close": "关闭",
+      "requestButton": "发送关于此证书的咨询"
+    },
+    "requestForm": {
+      "heading": "发送证书咨询",
+      "subtitle": "填写表单，了解您感兴趣的证书详情——我们的专家将尽快与您联系。",
+      "name": "您的姓名",
+      "phone": "电话号码",
+      "email": "电子邮箱",
+      "company": "公司",
+      "certificateLabel": "证书",
+      "certificatePlaceholder": "选择证书",
+      "message": "补充说明",
+      "submit": "发送咨询",
+      "submitting": "发送中……",
+      "successTitle": "我们已收到您的咨询！",
+      "successMessage": "我们的专家将尽快与您联系。",
+      "responseTime": "我们通常在24小时内回复。",
+      "errorMessage": "发生错误，请重试。"
+    },
+    "cta": {
+      "title": "想进一步了解我们的证书？",
+      "button": "联系我们"
+    }
+  }
+}

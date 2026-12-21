@@ -18,6 +18,11 @@ const TEXT: Record<string, { body: string; accept: string; decline: string }> = 
     accept: "Accept",
     decline: "Decline",
   },
+  zh: {
+    body: "我们使用分析类 Cookie 来改进网站。未经您同意，不会加载分析功能。",
+    accept: "接受",
+    decline: "拒绝",
+  },
 };
 
 function setConsent(value: "granted" | "denied") {

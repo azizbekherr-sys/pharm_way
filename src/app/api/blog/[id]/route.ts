@@ -37,7 +37,7 @@ export async function DELETE(_: NextRequest, { params }: { params: { id: string 
 
   const { data: before } = await supabaseAdmin
     .from("blog_posts")
-    .select("slug, published, content_ru, content_en")
+    .select("slug, published, content_ru, content_en, content_zh")
     .eq("id", params.id)
     .maybeSingle();
   const { error } = await supabaseAdmin.from("blog_posts").delete().eq("id", params.id);

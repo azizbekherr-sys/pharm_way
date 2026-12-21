@@ -9,6 +9,7 @@ export const siteConfig = {
     uz: "Toshkent sh., Shayxontohur tumani, Jangoh dahasi, 10-uy, 1-kirish",
     ru: "г. Ташкент, Шайхантахурский район, массив Джангох, дом 10, подъезд 1",
     en: "10 Jangoh (C-15) Block, Entrance 1, Shaykhontohur District, Tashkent",
+    zh: "塔什干市 Shaykhontohur 区 Jangoh（C-15）街区 10 号，1 号入口",
   },
   postalCode: "100128",
   // Ofis joylashuvi (Yandex xaritadagi nuqta: Jangoh dahasi, 10, 1-kirish).

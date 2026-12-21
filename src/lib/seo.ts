@@ -7,9 +7,10 @@ export const ogLocale: Record<string, string> = {
   uz: "uz_UZ",
   ru: "ru_RU",
   en: "en_US",
+  zh: "zh_CN",
 };
 
-const ALL_LOCALES = ["uz", "ru", "en"] as const;
+const ALL_LOCALES = ["uz", "ru", "en", "zh"] as const;
 
 /**
  * canonical + hreflang. `locales` — sahifa haqiqatda mavjud tillar (masalan,
@@ -125,6 +126,7 @@ const ORG_DESCRIPTION: Record<string, string> = {
   uz: "O'zbekistonda biologik faol qo'shimchalar (BFQ) va dori vositalarini import qilish va ro'yxatdan o'tkazish bo'yicha regulatory xizmatlar.",
   ru: "Регуляторные услуги по импорту и регистрации биологически активных добавок (БАД) и лекарственных средств в Узбекистане.",
   en: "Regulatory services for importing and registering dietary supplements (BFQ) and medicines in Uzbekistan.",
+  zh: "为膳食补充剂（BFQ）和药品进入乌兹别克斯坦提供进口与注册法规服务。",
 };
 
 export function buildOrganizationJsonLd(locale: string) {
@@ -138,7 +140,7 @@ export function buildOrganizationJsonLd(locale: string) {
     description: ORG_DESCRIPTION[locale] ?? ORG_DESCRIPTION.uz,
     address: {
       "@type": "PostalAddress",
-      streetAddress: siteConfig.address[locale as "uz" | "ru" | "en"] ?? siteConfig.address.uz,
+      streetAddress: siteConfig.address[locale as "uz" | "ru" | "en" | "zh"] ?? siteConfig.address.uz,
       addressLocality: "Toshkent",
       postalCode: siteConfig.postalCode,
       addressCountry: "UZ",
@@ -181,6 +183,13 @@ const KNOWS_ABOUT: Record<string, string[]> = {
     "Customs clearance",
     "Uzbekistan pharmaceutical regulation",
   ],
+  zh: [
+    "乌兹别克斯坦膳食补充剂（BFQ）注册",
+    "乌兹别克斯坦药品注册",
+    "药品进口",
+    "清关",
+    "乌兹别克斯坦医药法规",
+  ],
 };
 
 export function buildLocalBusinessJsonLd(locale: string) {
@@ -202,7 +211,7 @@ export function buildLocalBusinessJsonLd(locale: string) {
     email: siteConfig.email,
     address: {
       "@type": "PostalAddress",
-      streetAddress: siteConfig.address[locale as "uz" | "ru" | "en"] ?? siteConfig.address.uz,
+      streetAddress: siteConfig.address[locale as "uz" | "ru" | "en" | "zh"] ?? siteConfig.address.uz,
       addressLocality: "Toshkent",
       postalCode: siteConfig.postalCode,
       addressCountry: "UZ",

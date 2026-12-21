@@ -10,7 +10,7 @@ export const dynamic = "force-dynamic";
 const BOT_RE =
   /bot|crawl|spider|slurp|bingpreview|facebookexternalhit|whatsapp|telegram|preview|monitor|lighthouse|headless|pingdom|gtmetrix|uptimerobot|google-inspectiontool|curl|wget|python|axios|node-fetch/i;
 
-const LOCALES = new Set(["uz", "ru", "en"]);
+const LOCALES = new Set(["uz", "ru", "en", "zh"]);
 
 const PAGE_TYPES: Record<string, [string, string]> = {
   // birinchi segment -> [ro'yxat sahifasi turi, ichki sahifa turi]

@@ -110,13 +110,13 @@ export async function PartnerLogos({ t }: { t: SiteT }) {
 }
 
 const MAPS: { key: "yandex" | "google" | "twoGis"; label: Record<string, string>; color: string }[] = [
-  { key: "yandex", label: { uz: "Yandex Xarita", ru: "Яндекс Карты", en: "Yandex Maps" }, color: "#FC3F1D" },
-  { key: "google", label: { uz: "Google Maps", ru: "Google Карты", en: "Google Maps" }, color: "#34A853" },
-  { key: "twoGis", label: { uz: "2GIS", ru: "2ГИС", en: "2GIS" }, color: "#19AA1E" },
+  { key: "yandex", label: { uz: "Yandex Xarita", ru: "Яндекс Карты", en: "Yandex Maps", zh: "Yandex 地图" }, color: "#FC3F1D" },
+  { key: "google", label: { uz: "Google Maps", ru: "Google Карты", en: "Google Maps", zh: "Google 地图" }, color: "#34A853" },
+  { key: "twoGis", label: { uz: "2GIS", ru: "2ГИС", en: "2GIS", zh: "2GIS" }, color: "#19AA1E" },
 ];
 
 /** Aloqa sahifasi: manzil va Yandex / Google / 2GIS havolalari (xarita ustida). */
-export function MapLinks({ locale, t }: { locale: "uz" | "ru" | "en"; t: SiteT }) {
+export function MapLinks({ locale, t }: { locale: "uz" | "ru" | "en" | "zh"; t: SiteT }) {
   return (
     <div className="map-links">
       <a className="chip" href={siteConfig.maps.yandex} target="_blank" rel="noopener noreferrer">

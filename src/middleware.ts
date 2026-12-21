@@ -75,7 +75,7 @@ export default async function middleware(request: NextRequest) {
 export const config = {
   matcher: [
     "/",
-    "/(uz|ru|en)/:path*",
+    "/(uz|ru|en|zh)/:path*",
     "/admin/:path*",
     "/((?!api|og-image|_next|.*\\..*).*)",
   ],

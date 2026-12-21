@@ -11,7 +11,7 @@ import { split } from "@/components/site/split";
 type Props = {
   t: SiteT;
   L: (path: string) => string;
-  locale: "uz" | "ru" | "en";
+  locale: "uz" | "ru" | "en" | "zh";
   slots?: Record<string, ReactNode>;
 };
 

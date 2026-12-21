@@ -36,7 +36,7 @@ cp -a public "$PKG/app/public"
 # keshlaydi (2026-12-06). Fayl bo'lmasa Next.js (fallback: blocking) birinchi
 # so'rovda sahifani bazadan to'liq render qilib keshga yozadi — maqola
 # sahifalari ham shunday ishlaydi.
-for l in uz ru en; do
+for l in uz ru en zh; do
   rm -f "$PKG/app/.next/server/app/$l/blog.html" "$PKG/app/.next/server/app/$l/blog.rsc" "$PKG/app/.next/server/app/$l/blog.meta"
 done
 cp deploy/cpanel/app.js deploy/cpanel/package.json "$PKG/"
