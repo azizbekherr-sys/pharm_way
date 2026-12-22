@@ -60,10 +60,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   // Published blog posts use their real modification/publication dates. A post is
   // listed only in the languages it is actually translated into (untranslated
-  // ru/en URLs redirect to /uz and must not be submitted as separate pages).
+  // ru/en/zh URLs redirect to /uz and must not be submitted as separate pages).
   const { data: posts } = await supabaseAdmin
     .from("blog_posts")
-    .select("slug, updated_at, published_at, created_at, content_ru, content_en")
+    .select("slug, updated_at, published_at, created_at, content_ru, content_en, content_zh")
     .eq("published", true);
 
   for (const post of posts ?? []) {
